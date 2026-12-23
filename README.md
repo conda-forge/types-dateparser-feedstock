@@ -3,11 +3,13 @@ About types-dateparser-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/types-dateparser-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/python/typeshed
+Home: https://pypi.org/project/types-dateparser
 
 Package license: Apache-2.0 AND MIT
 
 Summary: Typing stubs for dateparser
+
+Development: https://github.com/python/typeshed/tree/main/stubs/dateparser
 
 Current build status
 ====================
