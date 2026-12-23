@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "1.5.0.20261220"
+  version: "1.5.0.20261223"
 
 package:
   name: types-dateparser
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-dateparser/types_dateparser-${{ version }}.tar.gz
-  sha256: b6472d8acb46bc0aed6cbacfe706bc87771b92baefd1b22c537bf793f0a4ee44
+  sha256: dc5f1e288e3f73974bfb5c31ba19537b84e5cadf04baaca28c998ea146d0124b
 
 build:
   number: 0
