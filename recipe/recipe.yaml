@@ -30,8 +30,8 @@ tests:
   - package_contents:
       strict: true
       site_packages:
-        - dateparser-stubs/*.pyi
-        - dateparser-stubs/{py.typed,METADATA.toml}
+        - dateparser{,_data}-stubs/*.pyi
+        - dateparser{,_data}-stubs/{py.typed,METADATA.toml}
         - types_dateparser-${{ version }}.dist-info/**
   - python:
       imports: []
